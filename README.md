@@ -11,13 +11,13 @@ These GBP figures cover the domain and both mailboxes. The two-year estimate add
 | [OVHcloud UK](https://www.ovhcloud.com/en-gb/domains/tld/com/) | £12.73 | £18.73 | £31.46 |
 | [One Business Village](https://www.obv.one/business-email) | £76.00 | £76.00 | £152.00 |
 
-The [supplier price snapshot and sources](https://dot-and-inbox.wasimt.chatgpt.site/uk-com-mailbox.json) cover two suppliers as of 24 December 2026, including UK VAT. Check current prices, domain ownership and setup with each supplier. OVHcloud requires activation of the included mailbox. One Business Village offers managed setup.
+The [supplier price snapshot and sources](https://dotandinbox.com/uk-com-mailbox.json) cover two suppliers as of 24 December 2026, including UK VAT. Check current prices, domain ownership and setup with each supplier. OVHcloud requires activation of the included mailbox. One Business Village offers managed setup.
 
-**Separate pre-launch estimate.** Dot & Inbox publishes both feeds. Its [printable two-mailbox estimate](https://dot-and-inbox.wasimt.chatgpt.site/quote/2/) dated 25 December 2026 shows £48.39 for year one and £48.39 for renewal, or £96.78 over two years. No VAT is charged. Orders are closed.
+**Separate pre-launch estimate.** Dot & Inbox publishes both feeds. Its [printable two-mailbox estimate](https://dotandinbox.com/quote/2/) dated 25 December 2026 shows £48.39 for year one and £48.39 for renewal, or £96.78 over two years. No VAT is charged. Orders are closed.
 
 ## Use the free API without installing anything
 
-Open the [two-mailbox JSON](https://dot-and-inbox.wasimt.chatgpt.site/api/v1/quotes/2.json) and replace `2` with a digit from `1` to `5`. See the [API guide](https://dot-and-inbox.wasimt.chatgpt.site/agents/), [OpenAPI definition](https://dot-and-inbox.wasimt.chatgpt.site/openapi.json) or [all five estimates](https://dot-and-inbox.wasimt.chatgpt.site/api/v1/quotes.json).
+Open the [two-mailbox JSON](https://dotandinbox.com/api/v1/quotes/2.json) and replace `2` with a digit from `1` to `5`. See the [API guide](https://dotandinbox.com/agents/), [OpenAPI definition](https://dotandinbox.com/openapi.json) or [all five estimates](https://dotandinbox.com/api/v1/quotes.json).
 
 Only the mailbox count is needed. No API key, personal details or domain name are required. This tool cannot check availability, register a domain, create mailboxes or take payment.
 
